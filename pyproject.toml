@@ -1,0 +1,13 @@
+[project]
+name = "investor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "praw>=7.8.1",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+reddit-saved-posts = "reddit_saved_posts:main"
